@@ -1,0 +1,16 @@
+build/
+build-codex/
+dist/
+runtime-validation/
+*.zip
+
+CMakeFiles/
+.qt/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+*.o
+*.a
+*.so
+*.user
